@@ -34,7 +34,9 @@
     text-align: center;
     border-color: aliceblue;
 }
-
+body{
+    margin: 0px;
+}
 #navbar a{
     padding-right: 30px;
     color: black;

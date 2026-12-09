@@ -25,3 +25,18 @@
 #card button:hover {
     background-color: #3a0bc8;
 }
+
+#navbar {
+    padding: 10px;
+    background-color: rgb(122, 205, 205);
+    border: solid;
+    margin-bottom: 50px;
+    text-align: center;
+    border-color: aliceblue;
+}
+
+#navbar a{
+    padding-right: 30px;
+    color: black;
+    text-decoration: none;
+}
